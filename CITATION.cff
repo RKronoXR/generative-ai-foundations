@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: >-
+  If you use these materials, please cite the relevant lesson and this course.
+  Each published notebook provides a lesson-specific citation and references.
+title: "Generative AI Foundations"
+authors:
+  - family-names: "González Valenzuela"
+    given-names: "Ricardo Eugenio"
+abstract: >-
+  A hands-on course in generative AI, currently in development, covering
+  foundations, image generation, language models, pretrained models,
+  retrieval-augmented generation, and agents with tools.
+keywords:
+  - generative AI
+  - deep learning
+  - education
+  - Jupyter notebooks
+preferred-citation:
+  type: generic
+  title: "Generative AI Foundations"
+  authors:
+    - family-names: "González Valenzuela"
+      given-names: "Ricardo Eugenio"
+  notes: "Course in development. Cite the specific lesson and version when available."

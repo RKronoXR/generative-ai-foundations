@@ -1,0 +1,7 @@
+# Generated local reading preview
+README-preview.html
+
+# Notebook and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
