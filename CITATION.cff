@@ -3,6 +3,7 @@ message: >-
   If you use these materials, please cite the relevant lesson and this course.
   Each published notebook provides a lesson-specific citation and references.
 title: "Generative AI Foundations"
+url: "https://github.com/RKronoXR/generative-ai-foundations"
 authors:
   - family-names: "González Valenzuela"
     given-names: "Ricardo Eugenio"
@@ -18,6 +19,8 @@ keywords:
 preferred-citation:
   type: generic
   title: "Generative AI Foundations"
+  url: "https://github.com/RKronoXR/generative-ai-foundations"
+  year: 2026
   authors:
     - family-names: "González Valenzuela"
       given-names: "Ricardo Eugenio"
