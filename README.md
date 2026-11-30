@@ -1,5 +1,7 @@
 # Generative AI Foundations
 
+> This course is being developed with assistance from ChatGPT and Codex, under the strict supervision of **Ricardo Eugenio González Valenzuela**. Despite careful review, errors or technical issues may remain. I welcome corrections, contributions, and suggestions to improve the material, especially if you find a lesson too dense, boring, or difficult to understand. Please share your feedback through an issue or pull request.
+
 Generative AI from scratch.
 
 A hands-on course for understanding how models generate images and text. Build small models, inspect their behavior, and use pretrained models to create applications you can evaluate.
