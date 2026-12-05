@@ -6,7 +6,7 @@ Generative AI from scratch.
 
 A hands-on course for understanding how models generate images and text. Build small models, inspect their behavior, and use pretrained models to create applications you can evaluate.
 
-> **Status: course in development.** This README describes the planned curriculum. Notebooks, datasets, and model checkpoints are not available yet.
+> **Status: course in development.** [Lesson 00](lessons/00-introduction-to-generative-ai.md) is available as a visual introduction, with three optional interactive examples. The remaining lessons, datasets, and model checkpoints are planned.
 
 ## Learning path
 
@@ -23,9 +23,9 @@ In **H**, the model decides whether to use a tool, receives its result, and repe
 
 ## Course index
 
-**36 planned lessons across 9 blocks.** Work at your own pace. Each lesson will center on a question, a notebook, and an experiment. Lessons marked **Optional extension** can be skipped without blocking later lessons.
+**36 planned lessons across 9 blocks.** Work at your own pace. Lessons combine visual explanations and experiments as concepts develop. Lesson 00 introduces the ideas without code; later lessons introduce programming after lab setup. Lessons marked **Optional extension** can be skipped without blocking later lessons.
 
-The links below lead to each block's outline. Lesson titles will link to their notebooks as they become available.
+The links below lead to each block's outline. Lesson titles will link to their materials as they become available.
 
 | Block | Lessons | Planned project |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ The links below lead to each block's outline. Lesson titles will link to their n
 
 ### A. Foundations for experimentation
 
-- **00 · What does it mean to generate?** Explore examples and distinguish learning patterns, copying, and combining.
+- **00 · [Introduction to generative AI](lessons/00-introduction-to-generative-ai.md).** A visual introduction to probability distributions, learning, and sampling. No code required. **Theory available.**
 - **01 · Set up your lab.** Run notebooks, organize your environment, and save a reproducible first experiment.
 - **02 · Data you can see.** Represent 2D points, MNIST digit images, and their labels with arrays and tensors.
 - **03 · Learning to generate 2D patterns.** Estimate a distribution from points arranged in rings or clusters, sample new points using a grid-based histogram, and compare the observed and generated patterns.
@@ -106,20 +106,27 @@ The 2D experiment introduces learning and sampling a distribution. MNIST then in
 - **34 · Design your experiment.** Choose a visual generator, a RAG system, or an assistant with tools; define the data, a baseline, and success criteria.
 - **35 · Publish a reproducible project.** Document setup, results, measured costs, limitations, sources, and resource licenses.
 
-## How each lesson will work
+## How practical lessons will work
 
-1. **Observe:** start with a demonstration and a concrete question.
-2. **Understand:** build intuition with visual explanations and the necessary mathematics.
-3. **Build:** implement a small model or system step by step.
-4. **Experiment:** change one variable and compare its effects.
-5. **Evaluate:** check the results and investigate failures.
-6. **Explore:** tackle a challenge with your own design choices.
+Lesson design follows all nine instructional events of Gagné and integrates Keller's motivational framework of Attention, Relevance, Confidence, and Satisfaction (ARCS). The remaining lessons will use the same authoring standard. Learner outcomes and motivation have not yet been evaluated in a student pilot.
+
+1. **Observe:** start with an explained demonstration.
+2. **Know the goal:** see what you will be able to do and how to check it.
+3. **Recall:** connect the topic to something you already know.
+4. **Understand:** study a small set of concepts with visual explanations.
+5. **Follow:** work through a modeled example with guidance.
+6. **Try:** apply the idea in a supported experiment.
+7. **Improve:** use specific feedback to correct your reasoning.
+8. **Check:** solve new cases against clear success criteria.
+9. **Apply and remember:** transfer the idea and retrieve it at a later session.
 
 Each practice will include its requirements, measured runtime, random seeds, and experiment settings. Longer training exercises will offer prepared checkpoints for exploration.
 
-## First planned lab: character generation
+Exercises will include worked solutions. Introductory readings explain the ideas before programming begins. In practical notebooks, saved figures make the lesson readable on GitHub; optional live controls let you change the experiment when running it in Jupyter or Colab. [GitHub renders notebooks as static HTML](https://docs.github.com/en/repositories/working-with-files/using-files/working-with-non-code-files).
 
-The first lab to be developed will cover diffusion, corresponding to lessons **11–15**. It will use images created at **64×64**, with clear silhouettes and recognizable attributes such as character type, color, and accessory.
+## Planned visual lab: character generation
+
+A later lab will cover diffusion, corresponding to lessons **11–15**. It will use images created at **64×64**, with clear silhouettes and recognizable attributes such as character type, color, and accessory.
 
 Experiments will progress from unconditional generation to individual attributes and combinations. Training images will need accurate labels describing the attributes they contain.
 
@@ -137,13 +144,21 @@ The course will prioritize local options and openly available model weights. Any
 
 Every published notebook will begin with its own technical specification: the exact model and dataset, input dimensions, training or inference mode, software environment, tested hardware, peak RAM/VRAM, measured runtime, and any external-service costs. Training and checkpoint-based exploration will be documented separately.
 
-The [compute guide](docs/compute-guide.md) explains the available execution routes. The [lesson template](templates/lesson-template.ipynb) includes the specification fields, evaluation plan, references, and lesson-specific citation. Requirements will be marked as planning targets until they have been measured on the stated configuration.
+The [compute guide](docs/compute-guide.md) explains the available execution routes. Requirements will be marked as planning targets until they have been measured on the stated configuration.
 
 ## Getting started
 
-While the course is being developed, you can review the outline and suggest improvements through an issue. Describe a concept you find difficult, a project you would like to build, or a hardware constraint.
+Start with [Lesson 00: Introduction to generative AI](lessons/00-introduction-to-generative-ai.md). It introduces the core ideas through familiar examples and visual explanations. Reading it requires no Python installation.
 
-The first development milestone is a complete, reproducible diffusion lab. The introductory blocks will follow so the course can be studied from lesson 00 onward.
+### Interactive examples
+
+Download an HTML file (or clone the repository) and open it in a browser. These examples work offline without installation. GitHub’s file viewer shows their source; the lesson includes matching static figures.
+
+- [Explore the MNIST digit map](lessons/lesson00-media/explore-mnist.html#map).
+- [Change the digit probabilities](lessons/lesson00-media/explore-probabilities.html#probabilities).
+- [Compare discrimination and generation](lessons/lesson00-media/explore-generation.html#generation).
+
+As the course develops, suggest improvements through an issue: describe a concept you find difficult, a project you would like to build, or a hardware constraint.
 
 ## Sources and contributions
 
